@@ -21,15 +21,14 @@ SmartGardener Holon Brains/Agents Plugins
 
 - [Circadian Timer For Plot](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_rectarealight.html)
 
-- [Season Timer For Walls]
-(https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_spotlights.html)
+- [Season Timer For Walls](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_spotlights.html)
 
 - [Season Timer For Plot](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_pointlights2.html)
 
 
 SmartGardener Informon Brains/Agents Plugins
 ---------------------
-- [Seeding agent](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/#webgl_geometry_spline_editor
+- [Seeding agent](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/#webgl_geometry_spline_editor)
 
 - [Pumping agent](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/#webgl_modifier_tessellation)
 

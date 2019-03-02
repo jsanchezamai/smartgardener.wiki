@@ -25,6 +25,9 @@ SmartGardener Holon Brains/Agents Plugins
 
 - [Season Timer For Plot](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_pointlights2.html)
 
+- [Plot Supervisor agent]()
+
+- [Wall Supervisor agent]()
 
 SmartGardener Informon Brains/Agents Plugins
 ---------------------
@@ -34,5 +37,6 @@ SmartGardener Informon Brains/Agents Plugins
 
 - [Harvester agent](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/#webgl_materials_variations_phong)
 
+- [Health agent]()
 
-
+- [Energy agent]()

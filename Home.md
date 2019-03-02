@@ -1,7 +1,7 @@
 SmartGardener
 ================
 
-PoC Prototype SmartGardener Playground
+SmartGardener Playground
 ---------------
 See [folder playground](./src/playground). Visit [[Playground]]
 

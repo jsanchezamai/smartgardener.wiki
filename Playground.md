@@ -17,7 +17,7 @@ Playground
 
 SmartGardener Holon Brains/Agents Plugins
 ---------------------
-- [Circadian Wall Timer For Walls](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_physical.html)
+- [Circadian Timer For Walls](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_physical.html)
 
 - [Circadian Timer For Plot](https://jsanchezamai.github.io/smartgardener/src/playground/threejs/examples/webgl_lights_rectarealight.html)
 

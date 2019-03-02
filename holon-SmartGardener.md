@@ -1,7 +1,7 @@
 An app that allows to create an SmartGardener for a wall.
 
 A wall defined by:
-- [[holon/null/Region]] 
-- [[holon/null/Environment]]
-- [[holon/null/Dimensions]]
+- [[holon/2/Region]] 
+- [[holon/1/Environment]]
+- [[holon/0/Dimensions]]
 - [[holon/null/Type of citizen (plant)]]

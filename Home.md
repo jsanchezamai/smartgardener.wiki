@@ -3,7 +3,7 @@ SmartGardener
 
 PoC Prototype SmartGardener Playground
 ---------------
-See [folder playground](./playground). Visit [[Playground]]
+See [folder playground](./src/playground). Visit [[Playground]]
 
 SmartGardener Holon
 ---------------

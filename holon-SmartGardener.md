@@ -9,5 +9,6 @@ A wall defined by:
 - Release [SmartGardener Plot Dashboard](https://github.com/fablabbcn/smartcitizen-react-dashboard)
 - Release [SmartGardener Wall Dashboard](https://github.com/fablabbcn/smartcitizen-now-dashboard).
 
-- Release [Leaf Dashboard](https://github.com/jsanchezamai/smartgardener/tree/master/src/playground/smartgardener-playground/LeafApp/)
-- Release [Steam Dashboard](https://github.com/jsanchezamai/smartgardener/tree/master/src/playground/smartgardener-playground/SteamApp/index.html).
+- Release Leaf Dashboard [src](https://github.com/jsanchezamai/smartgardener/tree/master/src/playground/smartgardener-playground/LeafApp/) /
+[demo](https://jsanchezamai.github.io/smartgardener/src/playground/smartgardener-playground/LeafApp/index.html)
+- Release Steam Dashboard [src](https://github.com/jsanchezamai/smartgardener/tree/master/src/playground/smartgardener-playground/SteamApp/index.html)/ [demo](https://jsanchezamai.github.io/smartgardener/src/playground/smartgardener-playground/WallDashboard/index.html).

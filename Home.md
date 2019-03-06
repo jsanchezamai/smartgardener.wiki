@@ -7,13 +7,14 @@ From user point of view:
 
 Users arrive to Landpage. There, the user finds downloads and docs. (**Original SC version only needs to change texts**).
 
-So, Node-Red wizard is a wiring assistant for the user to define and prepare a wall. Plots and plants, and SmartCitizen devices with LAN should be managed at on-boarding process. (**Current SC version means one app wizard per SC device, changes should be done to configure all SC devices in the wall at once.**).
+So, Node-Red wizard is a wiring assistant for the user to define and prepare a wall. Plots and plants, and SmartCitizen devices with LAN should be managed at on-boarding process. (**Current SC version means one app wizard per SC device, changes should be done to configure all SC devices in the wall at once**).
 
 User should be able to look in detail either a plot either the whole wall. (**Current SC version for device and zone dashboard needs to be parametrized**).
 
 User should be able to link a pre-configured per plant and region model [1]. Should be able to use Analysis framework and create customized brain and agents to load in the Playground. (**Current SC version provides and example to deal with pollution, this should be forked to wall interesting agents**).
 
 [1] https://docs.microsoft.com/en-us/windows/ai/convert-model-winmltools
+
 
 SmartGardener Playground
 ---------------
@@ -37,7 +38,7 @@ Developing time has been divided in 4 big [milestones](https://github.com/jsanch
 - Lifetime experience, [Informon](https://github.com/jsanchezamai/smartgardener/wiki/Informon).
 - Release.
 
-Road map 
+Software from SmartCitizen that should be customized
 ============
 
 [Playground](https://github.com/jsanchezamai/smartgardener/wiki/Playground)

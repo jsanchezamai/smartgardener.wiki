@@ -1,0 +1,1 @@
+Open [Wall dashboard][https://jsanchezamai.github.io/smartgardener/src/playground/smartgardener-playground/WallDashboard/index.html]
